@@ -1,0 +1,139 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mxGraphModel dx="1400" dy="900" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1654" pageHeight="1169" math="0" shadow="0">
+  <root>
+    <mxCell id="0" />
+    <mxCell id="1" parent="0" />
+    <mxCell id="admin_tbl" value="&lt;b&gt;admin&lt;/b&gt;&lt;hr/&gt;&lt;u&gt;&lt;b&gt;PK id: int&lt;/b&gt;&lt;/u&gt;&lt;br/&gt;username: varchar&lt;br/&gt;password: hash&lt;br/&gt;" style="shape=rectangle;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=8;spacingRight=8;spacingTop=6;fontColor=#202124;fontSize=11;rounded=1;strokeWidth=1.5;fillColor=#fdf2e9;strokeColor=#b06000;" vertex="1" parent="1">
+      <mxGeometry x="60" y="60" width="190" height="92" as="geometry" />
+    </mxCell>
+    <mxCell id="users_tbl" value="&lt;b&gt;users&lt;/b&gt;&lt;hr/&gt;&lt;u&gt;&lt;b&gt;PK id: int&lt;/b&gt;&lt;/u&gt;&lt;br/&gt;full_name: varchar&lt;br/&gt;email: varchar (UNIQUE)&lt;br/&gt;password: hash&lt;br/&gt;created_at: datetime&lt;br/&gt;" style="shape=rectangle;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=8;spacingRight=8;spacingTop=6;fontColor=#202124;fontSize=11;rounded=1;strokeWidth=1.5;fillColor=#e8f0fe;strokeColor=#1a73e8;" vertex="1" parent="1">
+      <mxGeometry x="310" y="60" width="230" height="128" as="geometry" />
+    </mxCell>
+    <mxCell id="companies_tbl" value="&lt;b&gt;companies&lt;/b&gt;&lt;hr/&gt;&lt;u&gt;&lt;b&gt;PK id: int&lt;/b&gt;&lt;/u&gt;&lt;br/&gt;company_name: varchar&lt;br/&gt;email: varchar (UNIQUE)&lt;br/&gt;password: hash&lt;br/&gt;is_approved: tinyint&lt;br/&gt;created_at: datetime&lt;br/&gt;" style="shape=rectangle;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=8;spacingRight=8;spacingTop=6;fontColor=#202124;fontSize=11;rounded=1;strokeWidth=1.5;fillColor=#e6f4ea;strokeColor=#137333;" vertex="1" parent="1">
+      <mxGeometry x="610" y="60" width="240" height="146" as="geometry" />
+    </mxCell>
+    <mxCell id="skills_tbl" value="&lt;b&gt;skills&lt;/b&gt;&lt;hr/&gt;&lt;u&gt;&lt;b&gt;PK id: int&lt;/b&gt;&lt;/u&gt;&lt;br/&gt;name: varchar (UNIQUE)&lt;br/&gt;" style="shape=rectangle;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=8;spacingRight=8;spacingTop=6;fontColor=#202124;fontSize=11;rounded=1;strokeWidth=1.5;fillColor=#fce4ec;strokeColor=#c62828;" vertex="1" parent="1">
+      <mxGeometry x="920" y="60" width="190" height="74" as="geometry" />
+    </mxCell>
+    <mxCell id="qualifications_tbl" value="&lt;b&gt;qualifications&lt;/b&gt;&lt;hr/&gt;&lt;u&gt;&lt;b&gt;PK id: int&lt;/b&gt;&lt;/u&gt;&lt;br/&gt;name: varchar&lt;br/&gt;field_name: varchar&lt;br/&gt;level_name: varchar&lt;br/&gt;category: varchar&lt;br/&gt;" style="shape=rectangle;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=8;spacingRight=8;spacingTop=6;fontColor=#202124;fontSize=11;rounded=1;strokeWidth=1.5;fillColor=#f3e5f5;strokeColor=#6a1b9a;" vertex="1" parent="1">
+      <mxGeometry x="1170" y="60" width="230" height="128" as="geometry" />
+    </mxCell>
+    <mxCell id="pwd_resets_tbl" value="&lt;b&gt;password_resets&lt;/b&gt;&lt;hr/&gt;&lt;u&gt;&lt;b&gt;PK id: int&lt;/b&gt;&lt;/u&gt;&lt;br/&gt;email: varchar&lt;br/&gt;account_type: enum&lt;br/&gt;token: varchar (UNIQUE)&lt;br/&gt;expires_at: datetime&lt;br/&gt;used_at: datetime&lt;br/&gt;" style="shape=rectangle;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=8;spacingRight=8;spacingTop=6;fontColor=#202124;fontSize=11;rounded=1;strokeWidth=1.5;fillColor=#f3e5f5;strokeColor=#6a1b9a;" vertex="1" parent="1">
+      <mxGeometry x="1460" y="60" width="230" height="146" as="geometry" />
+    </mxCell>
+    <mxCell id="applicants_tbl" value="&lt;b&gt;applicants&lt;/b&gt;&lt;hr/&gt;&lt;u&gt;&lt;b&gt;PK id: int&lt;/b&gt;&lt;/u&gt;&lt;br/&gt;&lt;i&gt;FK user_id (users)&lt;/i&gt;&lt;br/&gt;&lt;i&gt;FK qualification_id (qualifications)&lt;/i&gt;&lt;br/&gt;phone: varchar&lt;br/&gt;address: varchar&lt;br/&gt;nic: varchar&lt;br/&gt;dob: date&lt;br/&gt;gender: varchar&lt;br/&gt;experience_years: int&lt;br/&gt;created_at: datetime&lt;br/&gt;" style="shape=rectangle;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=8;spacingRight=8;spacingTop=6;fontColor=#202124;fontSize=11;rounded=1;strokeWidth=1.5;fillColor=#e8f0fe;strokeColor=#1a73e8;" vertex="1" parent="1">
+      <mxGeometry x="60" y="340" width="260" height="218" as="geometry" />
+    </mxCell>
+    <mxCell id="jobs_tbl" value="&lt;b&gt;jobs&lt;/b&gt;&lt;hr/&gt;&lt;u&gt;&lt;b&gt;PK id: int&lt;/b&gt;&lt;/u&gt;&lt;br/&gt;&lt;i&gt;FK company_id (companies)&lt;/i&gt;&lt;br/&gt;&lt;i&gt;FK min_qualification_id (qualifications)&lt;/i&gt;&lt;br/&gt;job_title: varchar&lt;br/&gt;job_category: varchar&lt;br/&gt;location: varchar&lt;br/&gt;salary: varchar&lt;br/&gt;deadline: date&lt;br/&gt;minimum_experience: int&lt;br/&gt;vacancies: int&lt;br/&gt;status: varchar&lt;br/&gt;created_at: datetime&lt;br/&gt;" style="shape=rectangle;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=8;spacingRight=8;spacingTop=6;fontColor=#202124;fontSize=11;rounded=1;strokeWidth=1.5;fillColor=#e6f4ea;strokeColor=#137333;" vertex="1" parent="1">
+      <mxGeometry x="390" y="340" width="260" height="254" as="geometry" />
+    </mxCell>
+    <mxCell id="payments_tbl" value="&lt;b&gt;payments&lt;/b&gt;&lt;hr/&gt;&lt;u&gt;&lt;b&gt;PK id: int&lt;/b&gt;&lt;/u&gt;&lt;br/&gt;&lt;i&gt;FK company_id (companies)&lt;/i&gt;&lt;br/&gt;plan_type: varchar&lt;br/&gt;amount: int&lt;br/&gt;method: enum&lt;br/&gt;status: enum&lt;br/&gt;slip_path: varchar&lt;br/&gt;transaction_id: varchar&lt;br/&gt;expiry_date: date&lt;br/&gt;verified_at: datetime&lt;br/&gt;" style="shape=rectangle;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=8;spacingRight=8;spacingTop=6;fontColor=#202124;fontSize=11;rounded=1;strokeWidth=1.5;fillColor=#e6f4ea;strokeColor=#137333;" vertex="1" parent="1">
+      <mxGeometry x="720" y="340" width="250" height="218" as="geometry" />
+    </mxCell>
+    <mxCell id="req_types_tbl" value="&lt;b&gt;requirement_types&lt;/b&gt;&lt;hr/&gt;&lt;u&gt;&lt;b&gt;PK id: int&lt;/b&gt;&lt;/u&gt;&lt;br/&gt;name: varchar (UNIQUE)&lt;br/&gt;key_name: varchar (UNIQUE)&lt;br/&gt;input_type: varchar&lt;br/&gt;description: text&lt;br/&gt;is_file: tinyint&lt;br/&gt;" style="shape=rectangle;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=8;spacingRight=8;spacingTop=6;fontColor=#202124;fontSize=11;rounded=1;strokeWidth=1.5;fillColor=#fce4ec;strokeColor=#c62828;" vertex="1" parent="1">
+      <mxGeometry x="1040" y="340" width="240" height="146" as="geometry" />
+    </mxCell>
+    <mxCell id="admin_notif_tbl" value="&lt;b&gt;admin_notifications&lt;/b&gt;&lt;hr/&gt;&lt;u&gt;&lt;b&gt;PK id: int&lt;/b&gt;&lt;/u&gt;&lt;br/&gt;title: varchar&lt;br/&gt;message: text&lt;br/&gt;is_read: tinyint&lt;br/&gt;created_at: datetime&lt;br/&gt;" style="shape=rectangle;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=8;spacingRight=8;spacingTop=6;fontColor=#202124;fontSize=11;rounded=1;strokeWidth=1.5;fillColor=#fdf2e9;strokeColor=#b06000;" vertex="1" parent="1">
+      <mxGeometry x="1350" y="340" width="220" height="128" as="geometry" />
+    </mxCell>
+    <mxCell id="appl_skills_tbl" value="&lt;b&gt;applicant_skills&lt;/b&gt;&lt;hr/&gt;&lt;u&gt;&lt;b&gt;PK user_id (FK)&lt;/b&gt;&lt;/u&gt;&lt;br/&gt;&lt;u&gt;&lt;b&gt;PK skill_id (FK)&lt;/b&gt;&lt;/u&gt;&lt;br/&gt;" style="shape=rectangle;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=8;spacingRight=8;spacingTop=6;fontColor=#202124;fontSize=11;rounded=1;strokeWidth=1.5;fillColor=#fce4ec;strokeColor=#c62828;" vertex="1" parent="1">
+      <mxGeometry x="60" y="660" width="210" height="74" as="geometry" />
+    </mxCell>
+    <mxCell id="job_skills_tbl" value="&lt;b&gt;job_skills&lt;/b&gt;&lt;hr/&gt;&lt;u&gt;&lt;b&gt;PK job_id (FK)&lt;/b&gt;&lt;/u&gt;&lt;br/&gt;&lt;u&gt;&lt;b&gt;PK skill_id (FK)&lt;/b&gt;&lt;/u&gt;&lt;br/&gt;" style="shape=rectangle;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=8;spacingRight=8;spacingTop=6;fontColor=#202124;fontSize=11;rounded=1;strokeWidth=1.5;fillColor=#fce4ec;strokeColor=#c62828;" vertex="1" parent="1">
+      <mxGeometry x="330" y="660" width="210" height="74" as="geometry" />
+    </mxCell>
+    <mxCell id="job_reqs_tbl" value="&lt;b&gt;job_requirements&lt;/b&gt;&lt;hr/&gt;&lt;u&gt;&lt;b&gt;PK id: int&lt;/b&gt;&lt;/u&gt;&lt;br/&gt;&lt;i&gt;FK job_id (jobs)&lt;/i&gt;&lt;br/&gt;&lt;i&gt;FK requirement_type_id (req_types)&lt;/i&gt;&lt;br/&gt;requirement_value: varchar&lt;br/&gt;comparison_operator: varchar&lt;br/&gt;is_required: tinyint&lt;br/&gt;" style="shape=rectangle;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=8;spacingRight=8;spacingTop=6;fontColor=#202124;fontSize=11;rounded=1;strokeWidth=1.5;fillColor=#fce4ec;strokeColor=#c62828;" vertex="1" parent="1">
+      <mxGeometry x="600" y="660" width="260" height="146" as="geometry" />
+    </mxCell>
+    <mxCell id="conversations_tbl" value="&lt;b&gt;conversations&lt;/b&gt;&lt;hr/&gt;&lt;u&gt;&lt;b&gt;PK id: int&lt;/b&gt;&lt;/u&gt;&lt;br/&gt;applicant_id: int&lt;br/&gt;company_name: varchar&lt;br/&gt;job_id: int&lt;br/&gt;created_at: datetime&lt;br/&gt;" style="shape=rectangle;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=8;spacingRight=8;spacingTop=6;fontColor=#202124;fontSize=11;rounded=1;strokeWidth=1.5;fillColor=#e0f7fa;strokeColor=#006064;" vertex="1" parent="1">
+      <mxGeometry x="930" y="660" width="230" height="128" as="geometry" />
+    </mxCell>
+    <mxCell id="licenses_tbl" value="&lt;b&gt;licenses&lt;/b&gt;&lt;hr/&gt;&lt;u&gt;&lt;b&gt;PK id: int&lt;/b&gt;&lt;/u&gt;&lt;br/&gt;&lt;i&gt;FK applicant_id (applicants)&lt;/i&gt;&lt;br/&gt;license_name: varchar&lt;br/&gt;license_number: varchar&lt;br/&gt;file_path: varchar&lt;br/&gt;" style="shape=rectangle;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=8;spacingRight=8;spacingTop=6;fontColor=#202124;fontSize=11;rounded=1;strokeWidth=1.5;fillColor=#e8f0fe;strokeColor=#1a73e8;" vertex="1" parent="1">
+      <mxGeometry x="1230" y="660" width="235" height="128" as="geometry" />
+    </mxCell>
+    <mxCell id="certificates_tbl" value="&lt;b&gt;certificates&lt;/b&gt;&lt;hr/&gt;&lt;u&gt;&lt;b&gt;PK id: int&lt;/b&gt;&lt;/u&gt;&lt;br/&gt;&lt;i&gt;FK applicant_id (applicants)&lt;/i&gt;&lt;br/&gt;certificate_name: varchar&lt;br/&gt;file_path: varchar&lt;br/&gt;" style="shape=rectangle;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=8;spacingRight=8;spacingTop=6;fontColor=#202124;fontSize=11;rounded=1;strokeWidth=1.5;fillColor=#e8f0fe;strokeColor=#1a73e8;" vertex="1" parent="1">
+      <mxGeometry x="1530" y="660" width="230" height="110" as="geometry" />
+    </mxCell>
+    <mxCell id="applications_tbl" value="&lt;b&gt;applications&lt;/b&gt;&lt;hr/&gt;&lt;u&gt;&lt;b&gt;PK id: int&lt;/b&gt;&lt;/u&gt;&lt;br/&gt;&lt;i&gt;FK user_id (users)&lt;/i&gt;&lt;br/&gt;&lt;i&gt;FK applicant_id (applicants)&lt;/i&gt;&lt;br/&gt;&lt;i&gt;FK job_id (jobs)&lt;/i&gt;&lt;br/&gt;&lt;i&gt;FK company_id (companies)&lt;/i&gt;&lt;br/&gt;&lt;i&gt;FK qualification_id (qualifications)&lt;/i&gt;&lt;br/&gt;full_name: varchar&lt;br/&gt;email: varchar&lt;br/&gt;phone: varchar&lt;br/&gt;nic: varchar&lt;br/&gt;matching_score: int&lt;br/&gt;status: varchar&lt;br/&gt;cv_path: varchar&lt;br/&gt;custom_answers: text&lt;br/&gt;applied_at: datetime&lt;br/&gt;" style="shape=rectangle;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=8;spacingRight=8;spacingTop=6;fontColor=#202124;fontSize=11;rounded=1;strokeWidth=1.5;fillColor=#fdf2e9;strokeColor=#b06000;" vertex="1" parent="1">
+      <mxGeometry x="60" y="880" width="280" height="308" as="geometry" />
+    </mxCell>
+    <mxCell id="app_eval_tbl" value="&lt;b&gt;application_evaluation&lt;/b&gt;&lt;hr/&gt;&lt;u&gt;&lt;b&gt;PK id: int&lt;/b&gt;&lt;/u&gt;&lt;br/&gt;&lt;i&gt;FK application_id (applications)&lt;/i&gt;&lt;br/&gt;requirement_name: varchar&lt;br/&gt;required_value: varchar&lt;br/&gt;applicant_value: varchar&lt;br/&gt;result: varchar&lt;br/&gt;score: int&lt;br/&gt;remarks: text&lt;br/&gt;" style="shape=rectangle;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=8;spacingRight=8;spacingTop=6;fontColor=#202124;fontSize=11;rounded=1;strokeWidth=1.5;fillColor=#fdf2e9;strokeColor=#b06000;" vertex="1" parent="1">
+      <mxGeometry x="410" y="880" width="265" height="182" as="geometry" />
+    </mxCell>
+    <mxCell id="app_req_eval_tbl" value="&lt;b&gt;application_requirement_evaluations&lt;/b&gt;&lt;hr/&gt;&lt;u&gt;&lt;b&gt;PK id: int&lt;/b&gt;&lt;/u&gt;&lt;br/&gt;&lt;i&gt;FK application_id (applications)&lt;/i&gt;&lt;br/&gt;requirement_name: varchar&lt;br/&gt;match_result: varchar&lt;br/&gt;score: int&lt;br/&gt;notes: text&lt;br/&gt;is_required: tinyint&lt;br/&gt;" style="shape=rectangle;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=8;spacingRight=8;spacingTop=6;fontColor=#202124;fontSize=11;rounded=1;strokeWidth=1.5;fillColor=#fdf2e9;strokeColor=#b06000;" vertex="1" parent="1">
+      <mxGeometry x="740" y="880" width="280" height="164" as="geometry" />
+    </mxCell>
+    <mxCell id="conv_msgs_tbl" value="&lt;b&gt;conversation_messages&lt;/b&gt;&lt;hr/&gt;&lt;u&gt;&lt;b&gt;PK id: int&lt;/b&gt;&lt;/u&gt;&lt;br/&gt;&lt;i&gt;FK conversation_id (conversations)&lt;/i&gt;&lt;br/&gt;sender_type: enum&lt;br/&gt;sender_id: int&lt;br/&gt;message: text&lt;br/&gt;is_read: tinyint&lt;br/&gt;created_at: datetime&lt;br/&gt;" style="shape=rectangle;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=8;spacingRight=8;spacingTop=6;fontColor=#202124;fontSize=11;rounded=1;strokeWidth=1.5;fillColor=#e0f7fa;strokeColor=#006064;" vertex="1" parent="1">
+      <mxGeometry x="1090" y="880" width="245" height="164" as="geometry" />
+    </mxCell>
+    <mxCell id="e1" value="1 : 1" style="endArrow=ERmandOne;startArrow=ERone;html=1;rounded=0;strokeWidth=1.5;strokeColor=#495057;" edge="1" parent="1" source="users_tbl" target="applicants_tbl">
+      <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+    <mxCell id="e2" value="1 : N" style="endArrow=ERzeroToMany;startArrow=ERone;html=1;rounded=0;strokeWidth=1.5;strokeColor=#495057;" edge="1" parent="1" source="companies_tbl" target="jobs_tbl">
+      <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+    <mxCell id="e3" value="1 : N" style="endArrow=ERzeroToMany;startArrow=ERone;html=1;rounded=0;strokeWidth=1.5;strokeColor=#495057;" edge="1" parent="1" source="companies_tbl" target="payments_tbl">
+      <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+    <mxCell id="e4" value="1 : N" style="endArrow=ERzeroToMany;startArrow=ERone;html=1;rounded=0;strokeWidth=1.5;strokeColor=#495057;" edge="1" parent="1" source="users_tbl" target="applications_tbl">
+      <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+    <mxCell id="e5" value="1 : N" style="endArrow=ERzeroToMany;startArrow=ERone;html=1;rounded=0;strokeWidth=1.5;strokeColor=#495057;" edge="1" parent="1" source="applicants_tbl" target="applications_tbl">
+      <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+    <mxCell id="e6" value="1 : N" style="endArrow=ERzeroToMany;startArrow=ERone;html=1;rounded=0;strokeWidth=1.5;strokeColor=#495057;" edge="1" parent="1" source="jobs_tbl" target="applications_tbl">
+      <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+    <mxCell id="e7" value="1 : N" style="endArrow=ERzeroToMany;startArrow=ERone;html=1;rounded=0;strokeWidth=1.5;strokeColor=#495057;" edge="1" parent="1" source="applications_tbl" target="app_eval_tbl">
+      <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+    <mxCell id="e8" value="1 : N" style="endArrow=ERzeroToMany;startArrow=ERone;html=1;rounded=0;strokeWidth=1.5;strokeColor=#495057;" edge="1" parent="1" source="applications_tbl" target="app_req_eval_tbl">
+      <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+    <mxCell id="e9" value="1 : N" style="endArrow=ERzeroToMany;startArrow=ERone;html=1;rounded=0;strokeWidth=1.5;strokeColor=#495057;" edge="1" parent="1" source="applicants_tbl" target="appl_skills_tbl">
+      <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+    <mxCell id="e10" value="1 : N" style="endArrow=ERzeroToMany;startArrow=ERone;html=1;rounded=0;strokeWidth=1.5;strokeColor=#495057;" edge="1" parent="1" source="skills_tbl" target="appl_skills_tbl">
+      <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+    <mxCell id="e11" value="1 : N" style="endArrow=ERzeroToMany;startArrow=ERone;html=1;rounded=0;strokeWidth=1.5;strokeColor=#495057;" edge="1" parent="1" source="jobs_tbl" target="job_skills_tbl">
+      <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+    <mxCell id="e12" value="1 : N" style="endArrow=ERzeroToMany;startArrow=ERone;html=1;rounded=0;strokeWidth=1.5;strokeColor=#495057;" edge="1" parent="1" source="skills_tbl" target="job_skills_tbl">
+      <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+    <mxCell id="e13" value="1 : N" style="endArrow=ERzeroToMany;startArrow=ERone;html=1;rounded=0;strokeWidth=1.5;strokeColor=#495057;" edge="1" parent="1" source="jobs_tbl" target="job_reqs_tbl">
+      <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+    <mxCell id="e14" value="1 : N" style="endArrow=ERzeroToMany;startArrow=ERone;html=1;rounded=0;strokeWidth=1.5;strokeColor=#495057;" edge="1" parent="1" source="req_types_tbl" target="job_reqs_tbl">
+      <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+    <mxCell id="e15" value="1 : N" style="endArrow=ERzeroToMany;startArrow=ERone;html=1;rounded=0;strokeWidth=1.5;strokeColor=#495057;" edge="1" parent="1" source="qualifications_tbl" target="applicants_tbl">
+      <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+    <mxCell id="e16" value="1 : N" style="endArrow=ERzeroToMany;startArrow=ERone;html=1;rounded=0;strokeWidth=1.5;strokeColor=#495057;" edge="1" parent="1" source="qualifications_tbl" target="jobs_tbl">
+      <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+    <mxCell id="e17" value="1 : N" style="endArrow=ERzeroToMany;startArrow=ERone;html=1;rounded=0;strokeWidth=1.5;strokeColor=#495057;" edge="1" parent="1" source="conversations_tbl" target="conv_msgs_tbl">
+      <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+    <mxCell id="e18" value="1 : N" style="endArrow=ERzeroToMany;startArrow=ERone;html=1;rounded=0;strokeWidth=1.5;strokeColor=#495057;" edge="1" parent="1" source="applicants_tbl" target="licenses_tbl">
+      <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+    <mxCell id="e19" value="1 : N" style="endArrow=ERzeroToMany;startArrow=ERone;html=1;rounded=0;strokeWidth=1.5;strokeColor=#495057;" edge="1" parent="1" source="applicants_tbl" target="certificates_tbl">
+      <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+    <mxCell id="e20" value="Approves" style="endArrow=open;endSize=10;dashed=1;html=1;rounded=0;strokeWidth=2;strokeColor=#b06000;fontSize=11;" edge="1" parent="1" source="admin_tbl" target="companies_tbl">
+      <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+    <mxCell id="e21" value="Manages" style="endArrow=open;endSize=10;dashed=1;html=1;rounded=0;strokeWidth=2;strokeColor=#b06000;fontSize=11;" edge="1" parent="1" source="admin_tbl" target="jobs_tbl">
+      <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+    <mxCell id="e22" value="Verifies" style="endArrow=open;endSize=10;dashed=1;html=1;rounded=0;strokeWidth=2;strokeColor=#b06000;fontSize=11;" edge="1" parent="1" source="admin_tbl" target="payments_tbl">
+      <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+    <mxCell id="e23" value="Notified" style="endArrow=open;endSize=10;dashed=1;html=1;rounded=0;strokeWidth=2;strokeColor=#b06000;fontSize=11;" edge="1" parent="1" source="admin_tbl" target="admin_notif_tbl">
+      <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+  </root>
+</mxGraphModel>
